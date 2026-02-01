@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Услуги — Dental Pro</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- BACKGROUND -->
+<div class="bg">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="noise"></div>
+</div>
+
+<!-- HEADER -->
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__dot"></span>Dental Pro
+    </a>
+
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="services.html" class="activeLink">Услуги</a>
+      <a href="prices.html">Цены</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+
+    <div class="topbar__actions">
+      <button class="btn btn--ghost" id="btnWhatsAppTop">WhatsApp</button>
+      <a class="btn btn--primary" href="contacts.html">Записаться</a>
+    </div>
+
+    <button class="burger" id="burger"><span></span><span></span></button>
+  </div>
+
+  <div class="mobileNav" id="mobileNav">
+    <a href="index.html">Главная</a>
+    <a href="services.html">Услуги</a>
+    <a href="prices.html">Цены</a>
+    <a href="contacts.html">Контакты</a>
+  </div>
+</header>
+
+<!-- CONTENT -->
+<main>
+
+<section class="section">
+  <div class="container">
+
+    <!-- TITLE -->
+    <div class="section__head reveal">
+      <h2>Услуги</h2>
+      <p class="muted">Подробно, красиво и с реальными фото.</p>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="cards">
+      <article class="glass card reveal">
+        <div class="card__icon">✨</div>
+        <h3>Чистка</h3>
+        <p class="muted">Снятие налёта, полировка, рекомендации.</p>
+      </article>
+
+      <article class="glass card reveal">
+        <div class="card__icon">🛠️</div>
+        <h3>Кариес</h3>
+        <p class="muted">Современные материалы и аккуратная работа.</p>
+      </article>
+
+      <article class="glass card reveal">
+        <div class="card__icon">🧩</div>
+        <h3>Имплантация</h3>
+        <p class="muted">Подбор системы, этапы, гарантия.</p>
+      </article>
+
+      <article class="glass card reveal">
+        <div class="card__icon">😁</div>
+        <h3>Эстетика</h3>
+        <p class="muted">Отбеливание, виниры, дизайн улыбки.</p>
+      </article>
+    </div>
+
+    <!-- GALLERY -->
+    <div style="height:32px"></div>
+
+    <div class="section__head reveal">
+      <h2>Фото клиники</h2>
+      <p class="muted">Берутся напрямую из папки <code>assets/</code></p>
+    </div>
+
+    <div class="gallery">
+      <img class="reveal" src="assets/clinic-1.jpg" alt="Клиника 1">
+      <img class="reveal" src="assets/clinic-2.jpg" alt="Клиника 2">
+      <img class="reveal" src="assets/doctor.jpg" alt="Врач">
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="muted tiny">© 2026 Demo</div>
+    <a class="muted tiny" href="contacts.html">Запись →</a>
+  </div>
+</footer>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

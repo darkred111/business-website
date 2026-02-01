@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Цены — Dental Pro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg"><div class="blob b1"></div><div class="blob b2"></div><div class="noise"></div></div>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="index.html"><span class="brand__dot"></span>Dental Pro</a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="prices.html">Цены</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <div class="topbar__actions">
+        <button class="btn btn--ghost" id="btnWhatsAppTop">WhatsApp</button>
+        <a class="btn btn--primary" href="contacts.html">Записаться</a>
+      </div>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span></button>
+    </div>
+
+    <div class="mobileNav" id="mobileNav">
+      <a href="index.html">Главная</a>
+      <a href="services.html">Услуги</a>
+      <a href="prices.html">Цены</a>
+      <a href="contacts.html">Контакты</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Цены</h2>
+          <p class="muted">Пример оформления прайса. В реальном проекте — реальные услуги.</p>
+        </div>
+
+        <div class="pricing">
+          <article class="glass price reveal">
+            <div class="price__top">
+              <h3>Чистка</h3>
+              <div class="price__val">от 299 000</div>
+              <div class="muted">сум</div>
+            </div>
+            <ul><li>Осмотр</li><li>Рекомендации</li><li>Полировка</li></ul>
+            <a class="btn btn--ghost w100" href="contacts.html">Записаться</a>
+          </article>
+
+          <article class="glass price price--hot reveal">
+            <div class="hot">Популярно</div>
+            <div class="price__top">
+              <h3>Кариес</h3>
+              <div class="price__val">от 399 000</div>
+              <div class="muted">сум</div>
+            </div>
+            <ul><li>Анестезия</li><li>Пломба</li><li>Контроль</li></ul>
+            <a class="btn btn--primary w100" href="contacts.html">Записаться</a>
+          </article>
+
+          <article class="glass price reveal">
+            <div class="price__top">
+              <h3>Имплантация</h3>
+              <div class="price__val">от 2 990 000</div>
+              <div class="muted">сум</div>
+            </div>
+            <ul><li>План лечения</li><li>Этапы</li><li>Гарантия</li></ul>
+            <a class="btn btn--ghost w100" href="contacts.html">Записаться</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="muted tiny">© 2026 Demo</div>
+        <a class="muted tiny" href="contacts.html">Контакты →</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

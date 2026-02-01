@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dental Pro — Стоматология в Ташкенте</title>
+  <meta name="description" content="Премиальная стоматология в Ташкенте: лечение, чистка, имплантация. Запись онлайн в 1 клик." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Background decorations -->
+  <div class="bg">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="noise"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__dot"></span>
+        Dental Pro
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="prices.html">Цены</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <button class="btn btn--ghost" id="btnWhatsAppTop">WhatsApp</button>
+        <a class="btn btn--primary" href="contacts.html">Записаться</a>
+      </div>
+
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobileNav" id="mobileNav">
+      <a href="index.html">Главная</a>
+      <a href="services.html">Услуги</a>
+      <a href="prices.html">Цены</a>
+      <a href="contacts.html">Контакты</a>
+      <a class="btn btn--primary w100" href="contacts.html">Записаться</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__left reveal">
+          <div class="pill">
+            <span class="pill__spark"></span>
+            Ташкент • Запись онлайн • Без ожидания
+          </div>
+
+          <h1 class="hero__title">
+            Стоматология, которая выглядит <span class="grad">дорого</span> — и лечит так же
+          </h1>
+
+          <p class="hero__subtitle">
+            Современная диагностика, аккуратное лечение и прозрачные цены.
+            Заявка в 1 клик — сразу в WhatsApp.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="contacts.html">Записаться</a>
+            <button class="btn btn--ghost" id="btnWhatsAppHero">Написать в WhatsApp</button>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <b>1–2 мин</b>
+              <span>на запись</span>
+            </div>
+            <div class="stat">
+              <b>90+ / 100</b>
+              <span>скорость сайта</span>
+            </div>
+            <div class="stat">
+              <b>Без боли</b>
+              <span>бережный подход</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__right reveal">
+          <!-- HERO PHOTO (offline) -->
+          <img class="heroImg reveal" src="assets/hero.jpg" alt="Интерьер клиники">
+
+          <div class="glass cardHero">
+            <div class="cardHero__head">
+              <div>
+                <div class="tag">Сегодня есть окна</div>
+                <h3>Бесплатная консультация</h3>
+                <p class="muted">План лечения + ориентир по стоимости</p>
+              </div>
+              <div class="badgeIcon">🦷</div>
+            </div>
+
+            <div class="cardHero__grid">
+              <div class="mini">
+                <b>Чистка</b>
+                <span>от 299 000 сум</span>
+              </div>
+              <div class="mini">
+                <b>Кариес</b>
+                <span>от 399 000 сум</span>
+              </div>
+              <div class="mini">
+                <b>Имплант</b>
+                <span>от 2 990 000 сум</span>
+              </div>
+              <div class="mini">
+                <b>Гарантия</b>
+                <span>на работы</span>
+              </div>
+            </div>
+
+            <a class="btn btn--primary w100" href="contacts.html">Записаться сейчас</a>
+            <p class="tiny muted">Демо-сайт. Цены/тексты — пример оформления.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Услуги</h2>
+          <p class="muted">Коротко и по делу — чтобы клиент понял за 5 секунд.</p>
+        </div>
+
+        <div class="cards">
+          <article class="glass card reveal">
+            <div class="card__icon">✨</div>
+            <h3>Проф. чистка</h3>
+            <p class="muted">Снятие налёта, полировка, рекомендации по уходу.</p>
+          </article>
+
+          <article class="glass card reveal">
+            <div class="card__icon">🛠️</div>
+            <h3>Лечение кариеса</h3>
+            <p class="muted">Аккуратно, под анестезией, с контролем качества.</p>
+          </article>
+
+          <article class="glass card reveal">
+            <div class="card__icon">🧩</div>
+            <h3>Имплантация</h3>
+            <p class="muted">Подбор системы, план лечения, этапность работ.</p>
+          </article>
+
+          <article class="glass card reveal">
+            <div class="card__icon">😁</div>
+            <h3>Эстетика</h3>
+            <p class="muted">Отбеливание, виниры, дизайн улыбки.</p>
+          </article>
+        </div>
+
+        <div style="height:14px"></div>
+
+        <div class="glass reveal" style="padding:16px;">
+          <div style="display:flex; gap:10px; align-items:center; justify-content:space-between; flex-wrap:wrap;">
+            <div>
+              <b>Хотите подробнее?</b>
+              <div class="muted tiny">На отдельной странице — услуги + фотогалерея.</div>
+            </div>
+            <a class="btn btn--ghost" href="services.html">Открыть услуги →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="why">
+      <div class="container">
+        <div class="split">
+          <div class="reveal">
+            <h2>Почему выбирают нас</h2>
+            <p class="muted">
+              Здесь важно не количество текста, а ощущение доверия:
+              чисто, профессионально, понятно.
+            </p>
+
+            <div class="ticks">
+              <div class="tick reveal">✔ Современное оборудование и диагностика</div>
+              <div class="tick reveal">✔ Прозрачные цены и план лечения</div>
+              <div class="tick reveal">✔ Удобно с телефона — заявка в 1 клик</div>
+              <div class="tick reveal">✔ Быстрый сайт: клиент не “сваливается”</div>
+            </div>
+
+            <div class="bar">
+              <div class="bar__item reveal">
+                <span>Загрузка</span>
+                <b>⚡ 1–2 сек</b>
+              </div>
+              <div class="bar__item reveal">
+                <span>Адаптив</span>
+                <b>📱 идеально</b>
+              </div>
+              <div class="bar__item reveal">
+                <span>Запись</span>
+                <b>💬 WhatsApp</b>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass quote reveal">
+            <p class="quote__text">
+              “Мы хотели, чтобы сайт выглядел современно и вызывал доверие.
+              Клиенты стали чаще писать в мессенджер.”
+            </p>
+            <div class="quote__who">
+              <div class="avatar"></div>
+              <div>
+                <b>Администратор</b>
+                <span class="muted">пример отзыва (демо)</span>
+              </div>
+            </div>
+
+            <button class="btn btn--ghost w100" id="btnWhatsAppWhy">Хочу так же</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="quickLinks">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Быстрые разделы</h2>
+          <p class="muted">Это показывает клиенту, что сайт “настоящий”, а не один экран.</p>
+        </div>
+
+        <div class="pricing">
+          <article class="glass price reveal">
+            <div class="price__top">
+              <h3>Услуги + фото</h3>
+              <div class="muted">подробное описание</div>
+            </div>
+            <a class="btn btn--ghost w100" href="services.html">Открыть</a>
+          </article>
+
+          <article class="glass price price--hot reveal">
+            <div class="hot">Важно</div>
+            <div class="price__top">
+              <h3>Цены</h3>
+              <div class="muted">пример прайса</div>
+            </div>
+            <a class="btn btn--primary w100" href="prices.html">Открыть</a>
+          </article>
+
+          <article class="glass price reveal">
+            <div class="price__top">
+              <h3>Контакты</h3>
+              <div class="muted">форма + WhatsApp</div>
+            </div>
+            <a class="btn btn--ghost w100" href="contacts.html">Открыть</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="muted tiny">© 2026 Demo landing • сделано на чистом коде</div>
+        <a class="muted tiny" href="#top">Наверх ↑</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
